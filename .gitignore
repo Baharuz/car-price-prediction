@@ -20,3 +20,4 @@ models/*
 
 *.pkl
 *.joblib
+other_uploaded_files/
