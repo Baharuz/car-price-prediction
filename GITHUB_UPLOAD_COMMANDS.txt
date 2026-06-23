@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Add car price prediction project"
+git branch -M main
+git remote add origin https://github.com/Baharuz/car-price-prediction.git
+git push -u origin main

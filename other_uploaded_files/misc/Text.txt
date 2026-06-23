@@ -1,0 +1,52 @@
+﻿
+// buradaki yazıları alfabetik sıralamaya göre sıralayan fonksiyonu yazıız  sortNames
+/*
+
+	void pointers: Herhangi bir nesnenin adresini tutabilen pointera void pointer denir.
+	void türden bir pointer dereferans edilemez.
+	++,-- gibi pointer aritmetiği uygulanamaz.
+
+
+	void pointer türden bağımsız programlama yapmak için kullanılır. Generic programlama denir.
+	C++ programlamanın kingi  C++'dir.
+
+	örnek swap fonksiyonu iki tane nesneyi taks ediyorsa türden bagımsız şekilde .
+
+
+	void f1(int *p);
+	void f2(void *p);
+
+	İki tane nesneyi türden bagımsız şekilde yazan fonksiyon yazınız
+
+	sort etsin. ne türden dizi olursa olsun sort etsin.
+
+*/
+
+void gswap(void* vp1, void* vp2,size_t  n)
+{
+	char* p1 = (char*)vp1;
+	char* p2 = (char*)vp2;
+
+	while (n--)
+	{
+		char ctemp = *p1;
+		*p1++ = *p2;
+		*p2++ = ctemp;
+	}
+}
+
+
+int main()
+{
+	int ival1 = 10, ival2 = 20;
+	double dval1 = 15.3, dval2 = 25.3;
+
+
+	gswap(&ival1, &ival2,sizeof(int));
+
+	gswap(&dval1, &dval2, sizeof(double));
+
+	printf("ival1=%d ival2=%d\n", ival1, ival2);
+
+	printf("dval1=%f dval2=%f\n", dval1, dval2);
+}
